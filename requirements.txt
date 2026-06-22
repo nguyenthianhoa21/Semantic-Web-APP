@@ -1,0 +1,15 @@
+flask
+flask-cors
+werkzeug
+faiss-cpu
+numpy
+scikit-learn
+sentence-transformers
+transformers
+torch
+langchain-community
+langchain-core
+PyMuPDF
+python-docx
+pdf2image
+pytesseract
